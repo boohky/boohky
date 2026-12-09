@@ -33,7 +33,7 @@
           values="192;211.2;230.4;249.6;268.8;288;288;268.8;249.6;230.4;211.2;192;192;211.2;230.4;249.6;249.6;230.4;211.2;192;192"
           keyTimes="0;0.02;0.04;0.06;0.08;0.10;0.35;0.37;0.39;0.41;0.43;0.45;0.50;0.52;0.54;0.56;0.85;0.88;0.91;0.94;1"
           calcMode="discrete"
-          dur="10s" repeatCount="indefinite"/>
+          dur="9s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
 
@@ -131,7 +131,7 @@
           values="visible;hidden;visible"
           keyTimes="0;0.50;1"
           calcMode="discrete"
-          dur="10s"
+          dur="9s"
           repeatCount="indefinite"/>
       </text>
 
@@ -144,7 +144,7 @@
           values="hidden;visible;hidden"
           keyTimes="0;0.50;1"
           calcMode="discrete"
-          dur="10s"
+          dur="9s"
           repeatCount="indefinite"/>
       </text>
 
@@ -159,7 +159,7 @@
         values="192;211.2;230.4;249.6;268.8;288;288;268.8;249.6;230.4;211.2;192;192;211.2;230.4;249.6;249.6;230.4;211.2;192;192"
         keyTimes="0;0.02;0.04;0.06;0.08;0.10;0.35;0.37;0.39;0.41;0.43;0.45;0.50;0.52;0.54;0.56;0.85;0.88;0.91;0.94;1"
         calcMode="discrete"
-        dur="10s" repeatCount="indefinite"/>
+        dur="9s" repeatCount="indefinite"/>
 
       <animate attributeName="opacity"
         values="1;0;1"
